@@ -1,0 +1,20 @@
+{
+  "name": "shapely",
+  "package": "shapely",
+  "version": "1.0.0",
+  "title": "مكتبة shapely — الأشكال الجغرافية للغة APL",
+  "description": "الأشكال الجغرافية. كلمات عربية للغة APL تلف حزمة shapely.",
+  "entry": "shapely_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "shapely"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "shapely"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-shapely"
+}
