@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة shapely للغة APL
 
 الأشكال الجغرافية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `shapely`.
